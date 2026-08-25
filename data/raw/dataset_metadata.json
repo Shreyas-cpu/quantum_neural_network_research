@@ -1,0 +1,41 @@
+{
+    "project": "Quantum Neural Network (QNN) Empirical Research Suite",
+    "author": "Antigravity Research Engine",
+    "date_created": "2026-08-25",
+    "datasets": {
+        "quantum_phase_transition_ising": {
+            "title": "Transverse-Field Ising Model (TFIM) Quantum State & Phase Transition Benchmark",
+            "physical_system": "1D Spin-1/2 Quantum Chain with N=6 spins under Transverse Field",
+            "hamiltonian": "H = -J * sum(sigma_z_i * sigma_z_{i+1}) - h * sum(sigma_x_i)",
+            "critical_point": "h/J = 1.0 (Quantum Phase Transition in thermodynamic limit)",
+            "sample_count": 600,
+            "features": {
+                "transverse_field_h": "Dimensionless transverse magnetic field parameter h/J in [0.05, 2.5]",
+                "ground_state_energy": "Eigenvalue E_0 of the lowest energy state |psi_0>",
+                "energy_gap": "Spectral gap Delta = E_1 - E_0 between first excited and ground state",
+                "longitudinal_mag_abs": "Order parameter |<sigma_z>| measuring ferromagnetic spin alignment",
+                "transverse_mag_x": "Transverse magnetization <sigma_x> driven by the magnetic field",
+                "nearest_neighbor_corr_c1": "Two-body correlation <sigma_z_i sigma_z_{i+1}>",
+                "next_nearest_corr_c2": "Sub-leading correlation <sigma_z_i sigma_z_{i+2}>",
+                "entanglement_entropy": "Von Neumann bipartite entanglement entropy S(rho_A) across half-chain",
+                "all_spin_up_probability": "Basis projection probability |<00...0|psi_0>|^2",
+                "max_basis_probability": "Maximum basis state occupancy in the 2^N Hilbert space"
+            },
+            "target_variable": "quantum_phase_label (0 = Ferromagnetic Ordered Phase, 1 = Quantum Paramagnetic Disordered Phase)",
+            "qnn_suitability": "Ideal for benchmarking QNN parameterized quantum circuits (PQCs), testing quantum state classification, and verifying expressibility."
+        },
+        "quantum_breast_cancer_qml": {
+            "title": "Standardized Clinical Diagnostic Benchmark for QNNs (UCI / Nature QML)",
+            "sample_count": 569,
+            "feature_count": 30,
+            "target_variable": "diagnosis_target (0 = Malignant, 1 = Benign)",
+            "encoding_strategy": "PCA-reduced 4-qubit and 8-qubit Angle and IQP (ZZFeatureMap) embedding"
+        },
+        "quantum_synthetic_non_linear_entanglement": {
+            "title": "Synthetic Non-Linear Topological Quantum State Dataset",
+            "sample_count": 500,
+            "target_variable": "target_class (0 = Outer Ring, 1 = Inner Core)",
+            "purpose": "Evaluation of quantum kernel trick, variational ansatz depth, and expressiveness"
+        }
+    }
+}

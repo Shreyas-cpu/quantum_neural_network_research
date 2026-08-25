@@ -1,0 +1,8 @@
+Paradigm,Model Name,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Train Time (s),Inference Latency (ms),Trainable Parameters
+Classical,Logistic Regression,0.9866666666666667,0.9770114942528736,1.0,0.9883720930232558,1.0,0.0135,0.6,5
+Classical,Support Vector Machine (RBF),0.9866666666666667,0.9770114942528736,1.0,0.9883720930232558,1.0,0.0055,1.02,1000
+Classical,Random Forest (100 Trees),1.0,1.0,1.0,1.0,1.0,0.1159,15.74,1000
+Classical,Gradient Boosting (GBDT),1.0,1.0,1.0,1.0,1.0,0.0682,0.94,1000
+Classical,Classical MLP (64-32-1),1.0,1.0,1.0,1.0,1.0,0.3617,0.67,2433
+Quantum,Variational Quantum Classifier (VQC),0.9866666666666667,0.9770114942528736,1.0,0.9883720930232558,1.0,15.2,14.57,41
+Hybrid Quantum,Hybrid Quantum Neural Network (HQNN),1.0,1.0,1.0,1.0,1.0,18.5,10.57,161
